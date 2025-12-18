@@ -1,0 +1,54 @@
+📘 Relationales Datenmodell – Fahrradladen
+
+
+1️⃣ Tabelle FAHRRAD
+
+FAHRRAD
+-----------------------------------------
+FahrradID (PK)
+Name
+Verkaufspreis
+Kommentar
+Lagerbestand
+
+Bedeutung:
+Speichert die Fertigwaren (verkaufsfertige Fahrräder).
+
+
+2️⃣ Tabelle BAUTEIL
+
+BAUTEIL
+-----------------------------------------
+BauteilID (PK)
+Name
+Einkaufspreis
+Kommentar
+Lagerbestand
+
+Bedeutung:
+Speichert die Rohwaren / Einzelteile, die eingekauft werden.
+
+
+3️⃣ Tabelle FAHRRAD_BAUTEIL
+
+FAHRRAD_BAUTEIL
+-----------------------------------------
+FahrradID (PK, FK → FAHRRAD.FahrradID)
+BauteilID (PK, FK → BAUTEIL.BauteilID)
+Menge
+
+
+Bedeutung:
+
+Löst die n:m-Beziehung zwischen Fahrrad und Bauteil auf
+
+Menge gibt an, wie oft ein Bauteil in einem Fahrrad verbaut ist
+
+
+🔗 Beziehungen im relationalen Modell
+
+FAHRRAD 1 : n FAHRRAD_BAUTEIL
+
+BAUTEIL 1 : n FAHRRAD_BAUTEIL
+
+Daraus ergibt sich logisch: FAHRRAD n : m BAUTEIL

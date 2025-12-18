@@ -1,0 +1,20 @@
+Fahrradhandel
+
+	Fahrrad
+	-Name
+	-VK
+	-Kommentar
+	-Lagerbestand
+
+		Sattel
+		Pedale
+		Lenker
+		Rahmen
+		usw.
+		-Name
+		-Einkaufspreis
+		-Kommentar
+		-Lagerbestand
+
+	Übersicht Fertigware/Rohware
+		-Anzeige: Kosten
